@@ -1,0 +1,19 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Nested git metadata backup (created during repo fix)
+CITYSCAPE-AI-/.git.inner-backup/
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
